@@ -1,3 +1,4 @@
+![Graph](graph.png)
 # 📊 Trader Behavior Analysis using Market Sentiment (Fear & Greed Index)
 
 ## 📌 Project Overview
